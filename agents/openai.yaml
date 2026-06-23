@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex App Show All Threads"
+  short_description: "Patch Codex App to show all sessions"
+  default_prompt: "Use $codex-app-show-all-threads to restore all Codex App session history."
